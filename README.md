@@ -3,7 +3,7 @@
 A contract for [import-linter]
 that forbids imports of external (i.e. not in the standard library) packages.
 
-[https://import-linter.readthedocs.io/en/stable/]: https://import-linter.readthedocs.io/en/stable/
+[import-linter]: https://import-linter.readthedocs.io/en/stable/
 
 ## Usage
 
