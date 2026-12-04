@@ -1,6 +1,6 @@
 [project]
 name = "import_linter_forbid_external_packages"
-version = "0.1.0"
+version = "0.2.0"
 authors = [
     {name = "Samuel Searles-Bryant", email = "sam@samueljsb.co.uk"},
 ]
