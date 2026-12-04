@@ -10,9 +10,10 @@ from importlinter.domain import imports
 
 if TYPE_CHECKING:
     from grimp import ImportGraph
+    from importlinter.domain.imports import Module
 
 
-def filter_stdlib_modules(modules: list[imports.Module]) -> None:
+def filter_stdlib_modules(modules: list[Module]) -> None:
     for idx, module in reversed(list(enumerate(modules))):
         package, *_ = module.name.partition('.')
         if package in sys.stdlib_module_names:
@@ -42,11 +43,11 @@ class Contract(forbidden.ForbiddenContract):
 
     def _find_forbidden_modules_to_visit(
         self,
-        source_module: imports.Module,
-        forbidden_modules: list[imports.Module],
+        source_module: Module,
+        forbidden_modules: list[Module],
         graph: ImportGraph,
         verbose: bool,  # noqa: FBT001
-    ) -> list[imports.Module]:  # pragma: no cover
+    ) -> list[Module]:  # pragma: no cover
         filter_stdlib_modules(forbidden_modules)
         return super()._find_forbidden_modules_to_visit(
             source_module, forbidden_modules, graph, verbose
