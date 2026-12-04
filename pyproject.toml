@@ -1,6 +1,6 @@
 [project]
 name = "import_linter_forbid_external_packages"
-version = "0.1.0"
+version = "0.2.0"
 authors = [
     {name = "Samuel Searles-Bryant", email = "sam@samueljsb.co.uk"},
 ]
@@ -20,7 +20,7 @@ classifiers = [  # pragma: alphabetize
 
 requires-python = ">=3.11"
 dependencies = [  # pragma: alphabetize
-    "import-linter",
+    "import-linter>=2.17",
 ]
 
 [project.urls]
